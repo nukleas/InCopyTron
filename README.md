@@ -1,6 +1,8 @@
 InCopyTron
 ==========
 
+> **Archived, no longer maintained.** Built between 2013 and 2018 for the production desk at Chemical & Engineering News, and tied to its vjoon K4 setup and house styles. It will not start from a fresh clone: the References plugin needs a `plugins/GURef.txt` data file that is not in this repo. DOI lookups also no longer work, because dx.doi.org now requires HTTPS. Kept for reference.
+
 InCopyTron is a tool set for InCopy and InDesign that helps analyze and improve articles. Integrates with vjoon K4.
 
 ## Purpose
